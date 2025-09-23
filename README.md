@@ -4,8 +4,6 @@ Este é um projeto de uma calculadora simples desenvolvida em Flutter como um ex
 
 ## 📸 Screenshot
 
-*Dica: Tire um print da sua calculadora funcionando no emulador ou celular e substitua o link abaixo pela imagem.*
-
 ![Screenshot da Calculadora](/imagens/calculadora.png)
 
 ## ✨ Funcionalidades
