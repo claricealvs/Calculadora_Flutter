@@ -33,14 +33,13 @@ Antes de começar, você vai precisar ter instalado em sua máquina as seguintes
 Siga os passos abaixo para executar o projeto localmente:
 
 1.  **Clone o repositório**
-    *(Substitua `seu-usuario/nome-do-repositorio` pelo link do seu repositório Git)*
     ```bash
-    git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+    git clone [https://github.com/claricealvs/Calculadora_Flutter.git](https://github.com/claricealvs/Calculadora_Flutter.git)
     ```
 
 2.  **Acesse a pasta do projeto**
     ```bash
-    cd nome-do-repositorio
+    cd Calculadora_Flutter
     ```
 
 3.  **Instale as dependências**
